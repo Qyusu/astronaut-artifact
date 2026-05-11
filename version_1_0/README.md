@@ -2,7 +2,7 @@ This folder contains the artifacts associated with the *Astronaut v1.0* paper.
 
 Paper: [Automating quantum feature map design via large language models](https://arxiv.org/abs/2504.07396v1)
 
-Source Code: https://github.com/Qyusu/astronaut/tree/f3e1dc56b990099e8a8d738d55556f1efd8130f0 (The paper version tag is "first-paper-20250409")
+Source Code: https://github.com/Qyusu/astronaut/tree/first-paper-20250409
 
 ### Contents
 #### `generated_code/`

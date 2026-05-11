@@ -10,6 +10,9 @@ settings used to produce the results reported in the associated papers.
   kernel programs from the main paper and ablation studies, together with the
   exact configuration files and environment templates. See
   `version_1_0/README.md` for detailed guidance and external references.
+- `version_2_0/` – Artifacts for *Astronaut v2.0*. Contains generated programs
+  for both quantum-kernel and VQE experiments, plus the corresponding settings.
+  Consult `version_2_0/README.md` for experiment-level explanations.
 - `LICENSE` – MIT license governing this artifact collection.
 
 ## Working With the Artifacts

@@ -1,0 +1,14 @@
+model_type: "vqe"
+experiment_name: "vqe_20250924"
+desc: "This is a VQE experiment."
+max_trial_num: 15
+max_idea_num: 2
+max_suggestion_num: 3
+filtering_steps: [5, 3]
+research_mode: "deep"
+existing_research_report_path: null
+reflection_type: "debate"
+max_reflection_round: 2
+max_scoring_round: 0
+log_level: "DEBUG"
+console_log_level: "INFO"
